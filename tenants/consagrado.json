@@ -1,0 +1,1688 @@
+{
+  "slug": "consagrado",
+  "demo": true,
+  "status": "published",
+  "vertical": "hotel",
+  "theme": "santuario",
+  "brand": {
+    "name": "Hotel Consagrado",
+    "descriptor": "Hotel em Aparecida · a 200 m do Santuário",
+    "tagline": "A fé chega. O descanso começa aqui.",
+    "logo": "Consagrado",
+    "mark": "crown",
+    "accent": "#C9A35A",
+    "accent2": "#14120F",
+    "whatsapp": "5512991640872",
+    "whatsappLabel": "(12) 99164-0872",
+    "email": "hotelconsagrado@gmail.com",
+    "phone": "(12) 99164-0872",
+    "instagram": "@hotelconsagrado",
+    "address": "Rua Monte Carmelo, 164",
+    "city": "Aparecida",
+    "state": "SP",
+    "cep": "12570-025",
+    "lat": -22.84608,
+    "lng": -45.23023
+  },
+  "hero": {
+    "image": "assets/img/consagrado-deluxe.jpg",
+    "landingImage": "assets/img/consagrado-hero.jpg",
+    "kicker": "Aparecida, SP · a 200 m do Santuário",
+    "title": "A fé chega. O *descanso* começa aqui.",
+    "subtitle": "80 quartos, café da manhã farto e uma equipe que recebe como família. O Consagrado fica a poucos passos do Santuário Nacional.",
+    "cta": "Reservar direto"
+  },
+  "about": {
+    "title": "Um hotel de verdade para quem vem em peregrinação.",
+    "text": "O Consagrado nasceu da reforma de dois prédios antigos, a poucos metros da Passarela da Fé. São 80 quartos, restaurante, café da manhã incluso e uma equipe acostumada a receber romarias, famílias e grupos de todo o Brasil.",
+    "stats": [
+      {
+        "value": "80",
+        "label": "quartos"
+      },
+      {
+        "value": "200 m",
+        "label": "do Santuário"
+      },
+      {
+        "value": "8,8",
+        "label": "avaliação dos hóspedes"
+      }
+    ],
+    "images": [
+      "assets/img/consagrado-lobby.jpg",
+      "assets/img/consagrado-breakfast.jpg"
+    ]
+  },
+  "rooms": [
+    {
+      "id": "standard-casal",
+      "name": "Standard Casal",
+      "description": "O essencial bem feito: cama confortável, ar-condicionado, TV e café da manhã incluso.",
+      "price": 289,
+      "capacity": 2,
+      "size": 16,
+      "bed": "Cama casal",
+      "image": "assets/img/consagrado-standard.jpg",
+      "amenities": [
+        "Ar-condicionado",
+        "TV",
+        "Wi-Fi",
+        "Café da manhã"
+      ],
+      "available": 18
+    },
+    {
+      "id": "triplo",
+      "name": "Triplo",
+      "description": "Espaço para a família ou para quem viaja em grupo, com cama casal e solteiro.",
+      "price": 379,
+      "capacity": 3,
+      "size": 22,
+      "bed": "Cama casal + solteiro",
+      "image": "assets/img/consagrado-triple.jpg",
+      "amenities": [
+        "Ar-condicionado",
+        "TV",
+        "Wi-Fi",
+        "Café da manhã",
+        "Frigobar"
+      ],
+      "available": 12
+    },
+    {
+      "id": "deluxe-queen",
+      "name": "Deluxe Queen",
+      "description": "Mais espaço e uma cama queen, para descansar de verdade entre uma missa e outra.",
+      "price": 429,
+      "capacity": 2,
+      "size": 24,
+      "bed": "Cama queen",
+      "image": "assets/img/consagrado-deluxe.jpg",
+      "amenities": [
+        "Ar-condicionado",
+        "Smart TV",
+        "Wi-Fi",
+        "Café da manhã",
+        "Cofre"
+      ],
+      "available": 6
+    }
+  ],
+  "experiences": [
+    {
+      "title": "Missa no Santuário",
+      "text": "O Santuário Nacional fica a 200 metros. A recepção ajuda com horários de missa e o melhor caminho a pé.",
+      "image": "assets/img/consagrado-sanctuary.jpg",
+      "tag": "Fé"
+    },
+    {
+      "title": "Caminho da fé",
+      "text": "A Passarela da Fé começa a poucos minutos. Um percurso para chegar sem pressa e voltar com calma.",
+      "image": "assets/img/consagrado-faith.jpg",
+      "tag": "A pé"
+    },
+    {
+      "title": "Café da manhã sem pressa",
+      "text": "Pão quentinho, frutas da estação e café coado, servido das 6h30 às 10h para quem acorda cedo.",
+      "image": "assets/img/consagrado-breakfast.jpg",
+      "tag": "À mesa"
+    }
+  ],
+  "dining": [
+    {
+      "title": "Restaurante Consagrado",
+      "text": "Cozinha brasileira, almoço e jantar no local, com opção de pensão completa para grupos.",
+      "image": "assets/img/consagrado-breakfast.jpg",
+      "hours": "12h às 14h30 · 19h às 21h30"
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Renata S.",
+      "origin": "São Paulo",
+      "text": "Café da manhã muito bom, quarto limpo e equipe atenciosa. Dá para ir a pé ao Santuário.",
+      "rating": 5
+    },
+    {
+      "name": "José A.",
+      "origin": "Taubaté",
+      "text": "Chegamos com a romaria e o check-in foi rápido. O quarto estava cheiroso e o café resolveu o dia.",
+      "rating": 5
+    },
+    {
+      "name": "Marina P.",
+      "origin": "Belo Horizonte",
+      "text": "Localização excelente, silencioso à noite e um atendimento que faz diferença.",
+      "rating": 4
+    }
+  ],
+  "policies": {
+    "checkin": "14h",
+    "checkout": "12h",
+    "cancel": "As condições de cancelamento são informadas na reserva.",
+    "pets": "Consulte a recepção sobre animais de estimação.",
+    "children": "Consulte as condições para crianças e grupos.",
+    "parking": "Não há estacionamento próprio. A recepção orienta as opções próximas.",
+    "breakfast": "Café da manhã incluso, das 6h30 às 10h.",
+    "accessibility": "Quartos acessíveis e banheiros adaptados, sob confirmação.",
+    "wifi": "Wi-Fi gratuito nas áreas comuns."
+  },
+  "seo": {
+    "title": "Hotel Consagrado · Aparecida, SP",
+    "description": "A 200 metros do Santuário Nacional, 80 quartos, café da manhã incluso e uma equipe acostumada a receber romarias."
+  },
+  "pms": {
+    "scenario": "12 de dezembro de 2026",
+    "occupancy": 85,
+    "adr": 318,
+    "revpar": 270,
+    "arrivals": 14,
+    "departures": 11,
+    "inHouse": 134,
+    "rooms": [
+      {
+        "number": "101",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "102",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "103",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "104",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "Rafael Nunes",
+        "until": "12/12"
+      },
+      {
+        "number": "105",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "106",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "107",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "108",
+        "type": "Standard Casal",
+        "status": "livre",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "109",
+        "type": "Standard Twin",
+        "status": "ocupado",
+        "guest": "Bruno Salles",
+        "until": "12/12"
+      },
+      {
+        "number": "110",
+        "type": "Standard Twin",
+        "status": "limpeza",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "111",
+        "type": "Standard Twin",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "112",
+        "type": "Standard Twin",
+        "status": "ocupado",
+        "guest": "Teresa Cunha",
+        "until": "13/12"
+      },
+      {
+        "number": "113",
+        "type": "Standard Twin",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "114",
+        "type": "Standard Twin",
+        "status": "manutencao",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "115",
+        "type": "Standard Twin",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "116",
+        "type": "Standard Twin",
+        "status": "livre",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "201",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "Helena Prado",
+        "until": "12/12"
+      },
+      {
+        "number": "202",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "Pe. João Batista",
+        "until": "12/12"
+      },
+      {
+        "number": "203",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "204",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "205",
+        "type": "Standard Casal",
+        "status": "livre",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "206",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "Paulo Vieira",
+        "until": "14/12"
+      },
+      {
+        "number": "207",
+        "type": "Standard Casal",
+        "status": "limpeza",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "208",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "209",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "210",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "Família Assis",
+        "until": "12/12"
+      },
+      {
+        "number": "211",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "212",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "213",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "Clara Mota",
+        "until": "12/12"
+      },
+      {
+        "number": "214",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "Elisa Martins",
+        "until": "12/12"
+      },
+      {
+        "number": "215",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "216",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "301",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "302",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "303",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "304",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "Marina Duarte",
+        "until": "13/12"
+      },
+      {
+        "number": "305",
+        "type": "Triplo",
+        "status": "limpeza",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "306",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "307",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "Luciana Reis",
+        "until": "14/12"
+      },
+      {
+        "number": "308",
+        "type": "Triplo",
+        "status": "manutencao",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "309",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "310",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "Regina Souza",
+        "until": "13/12"
+      },
+      {
+        "number": "311",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "312",
+        "type": "Standard Casal",
+        "status": "livre",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "313",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "314",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "315",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "316",
+        "type": "Standard Casal",
+        "status": "ocupado",
+        "guest": "Carla Menezes",
+        "until": "13/12"
+      },
+      {
+        "number": "401",
+        "type": "Deluxe Queen",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "402",
+        "type": "Deluxe Queen",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "403",
+        "type": "Deluxe Queen",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "404",
+        "type": "Deluxe Queen",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "405",
+        "type": "Deluxe Queen",
+        "status": "ocupado",
+        "guest": "Diego Farias",
+        "until": "14/12"
+      },
+      {
+        "number": "406",
+        "type": "Deluxe Queen",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "407",
+        "type": "Deluxe Queen",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "408",
+        "type": "Deluxe Queen",
+        "status": "ocupado",
+        "guest": "Vitor Hugo",
+        "until": "15/12"
+      },
+      {
+        "number": "409",
+        "type": "Acessível",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "410",
+        "type": "Acessível",
+        "status": "limpeza",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "411",
+        "type": "Acessível",
+        "status": "ocupado",
+        "guest": "Pedro Alves",
+        "until": "13/12"
+      },
+      {
+        "number": "412",
+        "type": "Acessível",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "413",
+        "type": "Deluxe Queen",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "414",
+        "type": "Deluxe Queen",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "415",
+        "type": "Deluxe Queen",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "416",
+        "type": "Deluxe Queen",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "501",
+        "type": "Standard Twin",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "502",
+        "type": "Standard Twin",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "503",
+        "type": "Standard Twin",
+        "status": "ocupado",
+        "guest": "Ana Clara",
+        "until": "15/12"
+      },
+      {
+        "number": "504",
+        "type": "Standard Twin",
+        "status": "manutencao",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "505",
+        "type": "Standard Twin",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "506",
+        "type": "Standard Twin",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "507",
+        "type": "Standard Twin",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "508",
+        "type": "Standard Twin",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "509",
+        "type": "Triplo",
+        "status": "limpeza",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "510",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "511",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "512",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "Sofia Klein",
+        "until": "12/12"
+      },
+      {
+        "number": "513",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      },
+      {
+        "number": "514",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "Davi Lopes",
+        "until": "12/12"
+      },
+      {
+        "number": "515",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "Marcos Lima",
+        "until": "12/12"
+      },
+      {
+        "number": "516",
+        "type": "Triplo",
+        "status": "ocupado",
+        "guest": "",
+        "until": ""
+      }
+    ],
+    "arrivalsList": [
+      {
+        "name": "Helena Prado",
+        "room": "201",
+        "time": "14:30",
+        "pax": 2,
+        "channel": "Direto",
+        "balance": 0
+      },
+      {
+        "name": "Bruno Salles",
+        "room": "109",
+        "time": "14:45",
+        "pax": 1,
+        "channel": "Booking.com",
+        "balance": 0
+      },
+      {
+        "name": "Carla Menezes",
+        "room": "316",
+        "time": "15:00",
+        "pax": 2,
+        "channel": "Expedia",
+        "balance": 180
+      },
+      {
+        "name": "Diego Farias",
+        "room": "405",
+        "time": "15:15",
+        "pax": 2,
+        "channel": "Direto",
+        "balance": 0
+      },
+      {
+        "name": "Sofia Klein",
+        "room": "512",
+        "time": "15:30",
+        "pax": 1,
+        "channel": "Decolar",
+        "balance": 0
+      },
+      {
+        "name": "Família Assis",
+        "room": "210",
+        "time": "16:30",
+        "pax": 4,
+        "channel": "Direto",
+        "balance": 1490
+      },
+      {
+        "name": "Rafael Nunes",
+        "room": "104",
+        "time": "17:00",
+        "pax": 2,
+        "channel": "Booking.com",
+        "balance": 0
+      },
+      {
+        "name": "Clara Mota",
+        "room": "213",
+        "time": "17:15",
+        "pax": 2,
+        "channel": "Direto",
+        "balance": 320
+      },
+      {
+        "name": "Pe. João Batista",
+        "room": "202",
+        "time": "14:20",
+        "pax": 2,
+        "channel": "Grupo",
+        "balance": 0,
+        "groupId": "romaria-taubate"
+      },
+      {
+        "name": "Luciana Reis",
+        "room": "203",
+        "time": "14:20",
+        "pax": 2,
+        "channel": "Grupo",
+        "balance": 0,
+        "groupId": "romaria-taubate"
+      },
+      {
+        "name": "Pedro Alves",
+        "room": "204",
+        "time": "14:20",
+        "pax": 2,
+        "channel": "Grupo",
+        "balance": 0,
+        "groupId": "romaria-taubate"
+      },
+      {
+        "name": "Ana Clara",
+        "room": "205",
+        "time": "14:20",
+        "pax": 2,
+        "channel": "Grupo",
+        "balance": 0,
+        "groupId": "romaria-taubate"
+      },
+      {
+        "name": "Teresa Cunha",
+        "room": "112",
+        "time": "18:00",
+        "pax": 2,
+        "channel": "Direto",
+        "balance": 0
+      },
+      {
+        "name": "Marcos Lima",
+        "room": "515",
+        "time": "18:10",
+        "pax": 1,
+        "channel": "Grupo",
+        "balance": 0,
+        "groupId": "romaria-motoristas"
+      }
+    ],
+    "departuresList": [
+      {
+        "name": "Rafael Nunes",
+        "room": "104",
+        "time": "11:00",
+        "status": "Aguardando",
+        "balance": 0
+      },
+      {
+        "name": "Clara Mota",
+        "room": "213",
+        "time": "11:15",
+        "status": "Aguardando",
+        "balance": 180
+      },
+      {
+        "name": "Família Assis",
+        "room": "210",
+        "time": "11:30",
+        "status": "Aguardando",
+        "balance": 0
+      },
+      {
+        "name": "Marina Duarte",
+        "room": "304",
+        "time": "12:00",
+        "status": "Aguardando",
+        "balance": 648
+      },
+      {
+        "name": "Helena Prado",
+        "room": "201",
+        "time": "12:00",
+        "status": "Aguardando",
+        "balance": 0
+      },
+      {
+        "name": "Bruno Salles",
+        "room": "109",
+        "time": "12:00",
+        "status": "Aguardando",
+        "balance": 0
+      }
+    ],
+    "housekeeping": [
+      {
+        "room": "305",
+        "task": "Limpeza de saída",
+        "status": "Atrasada",
+        "priority": "alta",
+        "assignee": "Bia"
+      },
+      {
+        "room": "410",
+        "task": "Limpeza completa",
+        "status": "Em andamento",
+        "priority": "média",
+        "assignee": "Ana"
+      },
+      {
+        "room": "509",
+        "task": "Troca de roupa",
+        "status": "Pendente",
+        "priority": "média",
+        "assignee": "Carla"
+      },
+      {
+        "room": "308",
+        "task": "Manutenção do ar",
+        "status": "Em andamento",
+        "priority": "alta",
+        "assignee": "Tiago"
+      },
+      {
+        "room": "504",
+        "task": "Reparo da fechadura",
+        "status": "Pendente",
+        "priority": "alta",
+        "assignee": "Tiago"
+      },
+      {
+        "room": "110",
+        "task": "Inspeção de amenities",
+        "status": "Concluída",
+        "priority": "baixa",
+        "assignee": "Ana"
+      },
+      {
+        "room": "207",
+        "task": "Limpeza de banheiro",
+        "status": "Pendente",
+        "priority": "média",
+        "assignee": "Bia"
+      },
+      {
+        "room": "312",
+        "task": "Conferência de enxoval",
+        "status": "Pendente",
+        "priority": "baixa",
+        "assignee": "Carla"
+      },
+      {
+        "room": "114",
+        "task": "Lâmpada do corredor",
+        "status": "Pendente",
+        "priority": "baixa",
+        "assignee": "Tiago"
+      },
+      {
+        "room": "416",
+        "task": "Limpeza de saída",
+        "status": "Aguardando",
+        "priority": "média",
+        "assignee": "Bia"
+      }
+    ],
+    "channels": [
+      {
+        "name": "Direto",
+        "value": 38
+      },
+      {
+        "name": "Booking.com",
+        "value": 34
+      },
+      {
+        "name": "Expedia",
+        "value": 12
+      },
+      {
+        "name": "Decolar",
+        "value": 9
+      },
+      {
+        "name": "Outros",
+        "value": 7
+      }
+    ],
+    "alerts": [
+      {
+        "type": "warning",
+        "title": "Romaria de Taubaté no hotel",
+        "text": "2 ônibus, 86 peregrinos e 44 quartos. Check-in de grupo concluído."
+      },
+      {
+        "type": "danger",
+        "title": "Limpeza atrasada no 3º andar",
+        "text": "5 quartos com chegada prevista para 14h20."
+      },
+      {
+        "type": "info",
+        "title": "Orçamento da Ferragem Santa Rita",
+        "text": "R$ 400 para o ar-condicionado do 304, aguardando aprovação."
+      },
+      {
+        "type": "warning",
+        "title": "Pix de grupo a conciliar",
+        "text": "R$ 1.240 recebidos da Romaria Santa Rita, sem vínculo com a reserva."
+      }
+    ],
+    "rates": [
+      {
+        "date": "10/12",
+        "weekday": "Qui",
+        "rate": 289,
+        "occupancy": 72
+      },
+      {
+        "date": "11/12",
+        "weekday": "Sex",
+        "rate": 349,
+        "occupancy": 88
+      },
+      {
+        "date": "12/12",
+        "weekday": "Sáb",
+        "rate": 429,
+        "occupancy": 98
+      },
+      {
+        "date": "13/12",
+        "weekday": "Dom",
+        "rate": 389,
+        "occupancy": 94
+      },
+      {
+        "date": "14/12",
+        "weekday": "Seg",
+        "rate": 299,
+        "occupancy": 76
+      },
+      {
+        "date": "15/12",
+        "weekday": "Ter",
+        "rate": 279,
+        "occupancy": 64
+      },
+      {
+        "date": "16/12",
+        "weekday": "Qua",
+        "rate": 289,
+        "occupancy": 68
+      }
+    ],
+    "fnrh": {
+      "sent": 128,
+      "pending": 9
+    }
+  },
+  "guest": {
+    "name": "Marina Duarte",
+    "firstName": "Marina",
+    "room": "304",
+    "roomType": "Deluxe Queen",
+    "checkin": "11 dez",
+    "checkout": "13 dez",
+    "nights": 2,
+    "balance": 648,
+    "deposit": 330,
+    "keyCode": "3048",
+    "groupId": "romaria-taubate",
+    "requests": [
+      {
+        "label": "Toalhas extras",
+        "status": "Em rota"
+      }
+    ],
+    "folio": [
+      {
+        "label": "Diária · 11/12",
+        "value": 429
+      },
+      {
+        "label": "Diária · 12/12",
+        "value": 429
+      },
+      {
+        "label": "Restaurante · 11/12",
+        "value": 120
+      }
+    ],
+    "upsells": [
+      {
+        "title": "Pensão completa",
+        "text": "Almoço e jantar no restaurante",
+        "price": 180
+      },
+      {
+        "title": "Late check-out",
+        "text": "Saída às 15h no domingo",
+        "price": 120
+      },
+      {
+        "title": "Lavanderia",
+        "text": "Uma peça, entrega no mesmo dia",
+        "price": 45
+      }
+    ]
+  },
+  "groups": [
+    {
+      "id": "romaria-taubate",
+      "name": "Romaria de Taubaté",
+      "short": "Taubaté",
+      "parish": "Catedral de Taubaté",
+      "city": "Taubaté, SP",
+      "origin": "Taubaté",
+      "distanceKm": 42,
+      "status": "No hotel",
+      "eta": "14:20",
+      "etaMinutes": 0,
+      "progress": 100,
+      "pax": 86,
+      "rooms": 44,
+      "roomsReady": 44,
+      "checkedIn": 86,
+      "busCount": 2,
+      "driver": "José Carlos",
+      "driverPhone": "(12) 98888-1010",
+      "plate": "FGH-2A19",
+      "busModel": "Marcopolo Paradiso",
+      "contact": "Pe. João Batista",
+      "contactPhone": "(12) 98888-1111",
+      "notes": "Grupo com 2 ônibus. Chegou às 14h18. Check-in de grupo concluído.",
+      "passengers": [
+        {
+          "name": "Pe. João Batista",
+          "room": "202",
+          "phone": "(12) 98888-1111",
+          "status": "No hotel"
+        },
+        {
+          "name": "Marina Duarte",
+          "room": "304",
+          "phone": "(12) 98888-1212",
+          "status": "No hotel"
+        },
+        {
+          "name": "Luciana Reis",
+          "room": "203",
+          "phone": "(12) 98888-1313",
+          "status": "No hotel"
+        },
+        {
+          "name": "Pedro Alves",
+          "room": "204",
+          "phone": "(12) 98888-1414",
+          "status": "No hotel"
+        },
+        {
+          "name": "Ana Clara",
+          "room": "205",
+          "phone": "(12) 98888-1515",
+          "status": "No hotel"
+        }
+      ]
+    },
+    {
+      "id": "romaria-santa-rita",
+      "name": "Romaria Santa Rita",
+      "short": "Santa Rita",
+      "parish": "Paróquia Santa Rita",
+      "city": "Lorena, SP",
+      "origin": "Lorena",
+      "distanceKm": 68,
+      "status": "Em rota",
+      "eta": "15:40",
+      "etaMinutes": 38,
+      "progress": 64,
+      "pax": 38,
+      "rooms": 19,
+      "roomsReady": 14,
+      "checkedIn": 0,
+      "busCount": 1,
+      "driver": "Antônio Reis",
+      "driverPhone": "(12) 98888-2020",
+      "plate": "ABC-7D42",
+      "busModel": "Volare Fly 10",
+      "contact": "Dona Cida",
+      "contactPhone": "(12) 98888-2121",
+      "notes": "19 quartos reservados. 14 prontos; 5 em limpeza.",
+      "passengers": [
+        {
+          "name": "Dona Cida",
+          "room": "211",
+          "phone": "(12) 98888-2121",
+          "status": "Em rota"
+        },
+        {
+          "name": "Joana Ribeiro",
+          "room": "212",
+          "phone": "(12) 98888-2222",
+          "status": "Em rota"
+        },
+        {
+          "name": "Carlos Eduardo",
+          "room": "215",
+          "phone": "(12) 98888-2323",
+          "status": "Em rota"
+        },
+        {
+          "name": "Márcia Lopes",
+          "room": "216",
+          "phone": "(12) 98888-2424",
+          "status": "Em rota"
+        },
+        {
+          "name": "Sebastião Lima",
+          "room": "301",
+          "phone": "(12) 98888-2525",
+          "status": "Em rota"
+        }
+      ]
+    },
+    {
+      "id": "romaria-motoristas",
+      "name": "Romaria dos Motoristas",
+      "short": "Motoristas",
+      "parish": "Santuário Nacional",
+      "city": "Guaratinguetá, SP",
+      "origin": "Guaratinguetá",
+      "distanceKm": 18,
+      "status": "Programada",
+      "eta": "18:10",
+      "etaMinutes": 96,
+      "progress": 12,
+      "pax": 22,
+      "rooms": 11,
+      "roomsReady": 8,
+      "checkedIn": 0,
+      "busCount": 1,
+      "driver": "Marcos Lima",
+      "driverPhone": "(12) 98888-3030",
+      "plate": "XYZ-9K77",
+      "busModel": "Mercedes Sprinter",
+      "contact": "Sebastião Rocha",
+      "contactPhone": "(12) 98888-3131",
+      "notes": "Saída de Guaratinguetá às 16h40. 11 quartos, 8 prontos.",
+      "passengers": [
+        {
+          "name": "Sebastião Rocha",
+          "room": "514",
+          "phone": "(12) 98888-3131",
+          "status": "Programada"
+        },
+        {
+          "name": "Marcos Lima",
+          "room": "515",
+          "phone": "(12) 98888-3030",
+          "status": "Programada"
+        },
+        {
+          "name": "José Carlos",
+          "room": "516",
+          "phone": "(12) 98888-3232",
+          "status": "Programada"
+        },
+        {
+          "name": "Paulo Vieira",
+          "room": "206",
+          "phone": "(12) 98888-3333",
+          "status": "Programada"
+        }
+      ]
+    },
+    {
+      "id": "familia-assis",
+      "name": "Família Assis",
+      "short": "Família Assis",
+      "parish": "—",
+      "city": "Pouso Alegre, MG",
+      "origin": "Pouso Alegre",
+      "distanceKm": 212,
+      "status": "Em rota",
+      "eta": "16:30",
+      "etaMinutes": 22,
+      "progress": 48,
+      "pax": 7,
+      "rooms": 3,
+      "roomsReady": 3,
+      "checkedIn": 0,
+      "busCount": 1,
+      "driver": "Rafael Assis",
+      "driverPhone": "(12) 98888-4040",
+      "plate": "DEF-1A23",
+      "busModel": "Van Executiva",
+      "contact": "Rafael Assis",
+      "contactPhone": "(12) 98888-4040",
+      "notes": "3 quartos, 7 pessoas. Chegada prevista para 16h30.",
+      "passengers": [
+        {
+          "name": "Rafael Assis",
+          "room": "210",
+          "phone": "(12) 98888-4040",
+          "status": "Em rota"
+        },
+        {
+          "name": "Beatriz Assis",
+          "room": "210",
+          "phone": "(12) 98888-4141",
+          "status": "Em rota"
+        },
+        {
+          "name": "Lucas Assis",
+          "room": "210",
+          "phone": "(12) 98888-4242",
+          "status": "Em rota"
+        }
+      ]
+    }
+  ],
+  "engineering": {
+    "budget": 18000,
+    "committed": 7840,
+    "pending": 1020,
+    "suppliers": [
+      {
+        "id": "ferragem-santa-rita",
+        "name": "Ferragem Santa Rita",
+        "category": "Ferragens, elétrica, hidráulica e construção",
+        "address": "Rua Santa Rita, 90 · Aparecida, SP",
+        "phone": "(12) 3105-1091",
+        "whatsapp": "5512981958256",
+        "email": "contato@ferragenssantarita.com.br",
+        "since": "1996",
+        "rating": 4.8,
+        "delivery": "Aparecida, Potim, Roseira, Guaratinguetá e Moreira César",
+        "note": "Materiais de construção, ferragens, elétrica e hidráulica. Entrega no hotel."
+      },
+      {
+        "id": "clima-vale",
+        "name": "Clima Vale",
+        "category": "Ar-condicionado e refrigeração",
+        "address": "Av. Getúlio Vargas, 420 · Aparecida, SP",
+        "phone": "(12) 3000-0000",
+        "whatsapp": "5512900000000",
+        "email": "contato@climavale.demo",
+        "since": "2018",
+        "rating": 4.6,
+        "delivery": "Aparecida e região",
+        "note": "Manutenção preventiva e corretiva de splits."
+      },
+      {
+        "id": "hidraulica-serra",
+        "name": "Hidráulica Serra",
+        "category": "Hidráulica e banheiros",
+        "address": "Rua José Roberto, 55 · Guaratinguetá, SP",
+        "phone": "(12) 3000-0001",
+        "whatsapp": "5512900000001",
+        "email": "contato@hidraulicaserra.demo",
+        "since": "2014",
+        "rating": 4.7,
+        "delivery": "Vale do Paraíba",
+        "note": "Reparos de box, sifões e vazamentos."
+      },
+      {
+        "id": "elevadores-atlas",
+        "name": "Elevadores Atlas",
+        "category": "Elevadores e segurança",
+        "address": "São José dos Campos, SP",
+        "phone": "(12) 3000-0002",
+        "whatsapp": "5512900000002",
+        "email": "contato@atlas.demo",
+        "since": "2009",
+        "rating": 4.5,
+        "delivery": "Região Sudeste",
+        "note": "Manutenção de elevadores e laudos."
+      }
+    ],
+    "tickets": [
+      {
+        "id": "FC-1042",
+        "room": "304",
+        "area": "Quarto 304",
+        "title": "Ar-condicionado não gela",
+        "description": "Split liga, mas não refrigera. Hóspede relatou calor à noite.",
+        "priority": "alta",
+        "status": "quote-received",
+        "source": "PMS · governança",
+        "openedBy": "Bia",
+        "openedAt": "2026-12-12T08:40:00-03:00",
+        "supplierId": null,
+        "cost": 0,
+        "sla": "4h",
+        "taskId": null
+      },
+      {
+        "id": "FC-1043",
+        "room": "512",
+        "area": "Quarto 512",
+        "title": "Fechadura travando",
+        "description": "Cartão entra, mas a porta exige duas tentativas. Risco de segurança.",
+        "priority": "alta",
+        "status": "approved",
+        "source": "PMS · recepção",
+        "openedBy": "Ana",
+        "openedAt": "2026-12-12T07:55:00-03:00",
+        "supplierId": "ferragem-santa-rita",
+        "cost": 480,
+        "sla": "6h",
+        "taskId": null
+      },
+      {
+        "id": "FC-1044",
+        "room": "208",
+        "area": "Quarto 208",
+        "title": "Box com vazamento",
+        "description": "Vazamento no canto do box, molhando o piso do banheiro.",
+        "priority": "média",
+        "status": "in-progress",
+        "source": "App do hóspede",
+        "openedBy": "Hóspede",
+        "openedAt": "2026-12-12T09:10:00-03:00",
+        "supplierId": "hidraulica-serra",
+        "cost": 350,
+        "sla": "8h",
+        "taskId": null
+      },
+      {
+        "id": "FC-1045",
+        "room": "corredor-2",
+        "area": "Corredor do 2º andar",
+        "title": "Lâmpadas queimadas",
+        "description": "Três luminárias do corredor estão apagadas.",
+        "priority": "baixa",
+        "status": "open",
+        "source": "PMS · governança",
+        "openedBy": "Carla",
+        "openedAt": "2026-12-12T10:20:00-03:00",
+        "supplierId": null,
+        "cost": 0,
+        "sla": "48h",
+        "taskId": null
+      },
+      {
+        "id": "FC-1046",
+        "room": "elevador-social",
+        "area": "Elevador social",
+        "title": "Ruído no elevador",
+        "description": "Ruído metálico no 3º andar. Uso restrito até avaliação.",
+        "priority": "crítica",
+        "status": "quote",
+        "source": "PMS · manutenção",
+        "openedBy": "Tiago",
+        "openedAt": "2026-12-12T06:30:00-03:00",
+        "supplierId": "elevadores-atlas",
+        "cost": 0,
+        "sla": "2h",
+        "taskId": null
+      }
+    ],
+    "quotes": [
+      {
+        "id": "OR-9001",
+        "ticketId": "FC-1042",
+        "supplierId": "ferragem-santa-rita",
+        "supplier": "Ferragem Santa Rita",
+        "items": [
+          {
+            "label": "Capacitor 35 uF",
+            "qty": 1,
+            "unit": 180
+          },
+          {
+            "label": "Mão de obra",
+            "qty": 1,
+            "unit": 220
+          }
+        ],
+        "total": 400,
+        "leadTime": "1 dia",
+        "validUntil": "13/12",
+        "status": "received",
+        "requestedAt": "2026-12-12T09:00:00-03:00"
+      },
+      {
+        "id": "OR-9002",
+        "ticketId": "FC-1042",
+        "supplierId": "clima-vale",
+        "supplier": "Clima Vale",
+        "items": [
+          {
+            "label": "Compressor rotativo",
+            "qty": 1,
+            "unit": 420
+          },
+          {
+            "label": "Mão de obra e gás",
+            "qty": 1,
+            "unit": 200
+          }
+        ],
+        "total": 620,
+        "leadTime": "2 dias",
+        "validUntil": "14/12",
+        "status": "received",
+        "requestedAt": "2026-12-12T09:05:00-03:00"
+      },
+      {
+        "id": "OR-9003",
+        "ticketId": "FC-1043",
+        "supplierId": "ferragem-santa-rita",
+        "supplier": "Ferragem Santa Rita",
+        "items": [
+          {
+            "label": "Fechadura eletrônica",
+            "qty": 1,
+            "unit": 380
+          },
+          {
+            "label": "Instalação",
+            "qty": 1,
+            "unit": 100
+          }
+        ],
+        "total": 480,
+        "leadTime": "1 dia",
+        "validUntil": "13/12",
+        "status": "approved",
+        "requestedAt": "2026-12-12T08:10:00-03:00"
+      },
+      {
+        "id": "OR-9004",
+        "ticketId": "FC-1044",
+        "supplierId": "hidraulica-serra",
+        "supplier": "Hidráulica Serra",
+        "items": [
+          {
+            "label": "Sifão e vedação",
+            "qty": 1,
+            "unit": 110
+          },
+          {
+            "label": "Mão de obra",
+            "qty": 1,
+            "unit": 240
+          }
+        ],
+        "total": 350,
+        "leadTime": "2 dias",
+        "validUntil": "14/12",
+        "status": "approved",
+        "requestedAt": "2026-12-12T09:20:00-03:00"
+      },
+      {
+        "id": "OR-9005",
+        "ticketId": "FC-1045",
+        "supplierId": "ferragem-santa-rita",
+        "supplier": "Ferragem Santa Rita",
+        "items": [],
+        "total": 0,
+        "leadTime": "",
+        "validUntil": "",
+        "status": "requested",
+        "requestedAt": "2026-12-12T10:30:00-03:00"
+      }
+    ],
+    "purchaseOrders": [
+      {
+        "id": "OC-501",
+        "ticketId": "FC-1043",
+        "quoteId": "OR-9003",
+        "supplier": "Ferragem Santa Rita",
+        "total": 480,
+        "status": "pending",
+        "createdAt": "2026-12-12T08:30:00-03:00",
+        "delivery": "13/12",
+        "approvedBy": "Camila"
+      },
+      {
+        "id": "OC-502",
+        "ticketId": "FC-1044",
+        "quoteId": "OR-9004",
+        "supplier": "Hidráulica Serra",
+        "total": 350,
+        "status": "delivered",
+        "createdAt": "2026-12-12T09:30:00-03:00",
+        "delivery": "12/12",
+        "approvedBy": "Camila"
+      }
+    ]
+  },
+  "owner": {
+    "name": "Camila",
+    "role": "Diretoria",
+    "group": "Grupo Consagrado · FC Engenharia",
+    "since": "2019"
+  },
+  "staff": [
+    {
+      "name": "Ana",
+      "role": "Recepção"
+    },
+    {
+      "name": "Bia",
+      "role": "Governança"
+    },
+    {
+      "name": "Tiago",
+      "role": "Manutenção"
+    },
+    {
+      "name": "Marcos",
+      "role": "Reservas"
+    },
+    {
+      "name": "Camila",
+      "role": "Diretoria"
+    }
+  ],
+  "ai": {
+    "greeting": "Olá, Marina. Sou a Consagrado, concierge digital do hotel. Posso consultar sua reserva, pedir governança ou orientar sua chegada ao Santuário.",
+    "suggestions": [
+      "Quais quartos estão livres?",
+      "Quero reservar um quarto.",
+      "Preciso de toalhas extras.",
+      "Como chego ao Santuário?"
+    ]
+  },
+  "keys": {
+    "cabinet": "Quadro da recepção · 80 posições",
+    "reader": "Leitor UHF RFID · 4 antenas",
+    "scanner": "Scanner USB HID · teclado",
+    "digital": [
+      {
+        "id": "DG-304-01",
+        "room": "304",
+        "guest": "Marina Duarte",
+        "status": "active",
+        "issued": "12/12 14:20",
+        "expires": "13/12 12:00"
+      }
+    ],
+    "events": [
+      {
+        "at": "12/12 14:20",
+        "type": "digital",
+        "label": "Chave digital emitida",
+        "detail": "Quarto 304 · Marina Duarte",
+        "tone": "info"
+      },
+      {
+        "at": "12/12 14:18",
+        "type": "sensor",
+        "label": "Chave 304 saiu do quadro",
+        "detail": "Sensor UHF · recepção",
+        "tone": "warn"
+      },
+      {
+        "at": "12/12 12:04",
+        "type": "return",
+        "label": "Chave 109 devolvida",
+        "detail": "QR conferido por Ana",
+        "tone": "ok"
+      },
+      {
+        "at": "12/12 11:58",
+        "type": "overdue",
+        "label": "Chave 104 em atraso",
+        "detail": "Check-out às 11h · não devolvida",
+        "tone": "danger"
+      }
+    ]
+  }
+}

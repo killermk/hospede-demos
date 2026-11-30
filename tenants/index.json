@@ -1,5 +1,18 @@
 [
   {
+    "slug": "consagrado",
+    "name": "Hotel Consagrado",
+    "descriptor": "Hotel em Aparecida · a 200 m do Santuário",
+    "city": "Aparecida",
+    "state": "SP",
+    "theme": "santuario",
+    "accent": "#C9A35A",
+    "hero": "assets/img/consagrado-deluxe.jpg",
+    "status": "published",
+    "tagline": "A fé chega. O descanso começa aqui.",
+    "featured": true
+  },
+  {
     "slug": "casa-mare",
     "name": "Casa Maré",
     "descriptor": "Hotel boutique · Paraty",
