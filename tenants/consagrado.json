@@ -17,7 +17,7 @@
     "email": "hotelconsagrado@gmail.com",
     "phone": "(12) 99164-0872",
     "instagram": "@hotelconsagrado",
-    "address": "Rua Monte Carmelo, 164",
+    "address": "Rua Monte Carmelo, 164 A",
     "city": "Aparecida",
     "state": "SP",
     "cep": "12570-025",
@@ -288,7 +288,7 @@
       },
       {
         "number": "116",
-        "type": "Standard Twin",
+        "type": "Triplo",
         "status": "livre",
         "guest": "",
         "until": ""
@@ -484,7 +484,7 @@
       },
       {
         "number": "312",
-        "type": "Standard Casal",
+        "type": "Deluxe Queen",
         "status": "livre",
         "guest": "",
         "until": ""
@@ -1074,7 +1074,7 @@
     "name": "Marina Duarte",
     "firstName": "Marina",
     "room": "304",
-    "roomType": "Deluxe Queen",
+    "roomType": "Triplo",
     "checkin": "11 dez",
     "checkout": "13 dez",
     "nights": 2,
@@ -1346,9 +1346,8 @@
         "whatsapp": "5512981958256",
         "email": "contato@ferragenssantarita.com.br",
         "since": "1996",
-        "rating": 4.8,
         "delivery": "Aparecida, Potim, Roseira, Guaratinguetá e Moreira César",
-        "note": "Materiais de construção, ferragens, elétrica e hidráulica. Entrega no hotel."
+        "note": "Materiais de construção, ferragens, elétrica e hidráulica. Entrega na região."
       },
       {
         "id": "clima-vale",

@@ -174,84 +174,84 @@
     "rooms": [
       {
         "number": "1201",
-        "type": "Executive",
+        "type": "Aurora Executive",
         "status": "ocupado",
         "guest": "Rafael Lima",
         "until": "14/12"
       },
       {
         "number": "1202",
-        "type": "Twin",
+        "type": "Aurora Twin",
         "status": "livre",
         "guest": "",
         "until": ""
       },
       {
         "number": "1203",
-        "type": "Executive",
-        "status": "limpeza",
+        "type": "Aurora Executive",
+        "status": "livre",
         "guest": "",
         "until": ""
       },
       {
         "number": "1204",
-        "type": "Studio",
+        "type": "Studio Aurora",
         "status": "ocupado",
         "guest": "Ana Beatriz",
         "until": "16/12"
       },
       {
         "number": "1205",
-        "type": "Executive",
+        "type": "Aurora Executive",
         "status": "ocupado",
         "guest": "Carlos Dias",
         "until": "13/12"
       },
       {
         "number": "1206",
-        "type": "Twin",
+        "type": "Aurora Twin",
         "status": "livre",
         "guest": "",
         "until": ""
       },
       {
         "number": "1207",
-        "type": "Executive",
+        "type": "Aurora Executive",
         "status": "ocupado",
         "guest": "Renata Sá",
         "until": "15/12"
       },
       {
         "number": "1208",
-        "type": "Executive",
+        "type": "Aurora Executive",
         "status": "ocupado",
         "guest": "Rafael Lima",
         "until": "14/12"
       },
       {
         "number": "1209",
-        "type": "Twin",
+        "type": "Aurora Twin",
         "status": "manutencao",
         "guest": "",
         "until": ""
       },
       {
         "number": "1210",
-        "type": "Studio",
+        "type": "Studio Aurora",
         "status": "livre",
         "guest": "",
         "until": ""
       },
       {
         "number": "1211",
-        "type": "Executive",
+        "type": "Aurora Executive",
         "status": "limpeza",
         "guest": "",
         "until": ""
       },
       {
         "number": "1212",
-        "type": "Twin",
+        "type": "Aurora Twin",
         "status": "livre",
         "guest": "",
         "until": ""

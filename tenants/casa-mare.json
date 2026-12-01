@@ -189,7 +189,7 @@
       {
         "number": "103",
         "type": "Suíte Jabaquara",
-        "status": "limpeza",
+        "status": "livre",
         "guest": "",
         "until": ""
       },
@@ -216,7 +216,7 @@
       },
       {
         "number": "203",
-        "type": "Bangalô",
+        "type": "Bangalô Piscina",
         "status": "manutencao",
         "guest": "",
         "until": ""
@@ -237,7 +237,7 @@
       },
       {
         "number": "301",
-        "type": "Bangalô",
+        "type": "Bangalô Piscina",
         "status": "ocupado",
         "guest": "Família Assis",
         "until": "16/12"
@@ -251,7 +251,7 @@
       },
       {
         "number": "303",
-        "type": "Suíte Maré",
+        "type": "Bangalô Piscina",
         "status": "livre",
         "guest": "",
         "until": ""
