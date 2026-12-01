@@ -260,7 +260,7 @@
     "arrivalsList": [
       {
         "name": "Helena Prado",
-        "room": "102",
+        "room": "104",
         "time": "14:30",
         "pax": 2,
         "channel": "Direto",
@@ -268,7 +268,7 @@
       },
       {
         "name": "Bruno Salles",
-        "room": "201",
+        "room": "101",
         "time": "15:00",
         "pax": 1,
         "channel": "Booking.com",
@@ -284,7 +284,7 @@
       },
       {
         "name": "Carla Menezes",
-        "room": "303",
+        "room": "302",
         "time": "16:00",
         "pax": 2,
         "channel": "Expedia",
@@ -292,7 +292,7 @@
       },
       {
         "name": "Diego Farias",
-        "room": "205",
+        "room": "204",
         "time": "18:15",
         "pax": 2,
         "channel": "Airbnb",
@@ -300,7 +300,7 @@
       },
       {
         "name": "Sofia Klein",
-        "room": "201",
+        "room": "202",
         "time": "19:00",
         "pax": 1,
         "channel": "Direto",

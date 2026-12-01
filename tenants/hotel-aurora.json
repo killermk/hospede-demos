@@ -291,38 +291,6 @@
         "balance": 0
       },
       {
-        "name": "Grupo Vega",
-        "room": "1202",
-        "time": "17:00",
-        "pax": 4,
-        "channel": "Direto",
-        "balance": 1280
-      },
-      {
-        "name": "Paulo Rezende",
-        "room": "1206",
-        "time": "18:00",
-        "pax": 2,
-        "channel": "Booking.com",
-        "balance": 0
-      },
-      {
-        "name": "Marta Lopes",
-        "room": "1210",
-        "time": "19:30",
-        "pax": 2,
-        "channel": "Airbnb",
-        "balance": 420
-      },
-      {
-        "name": "Igor Sena",
-        "room": "1212",
-        "time": "20:00",
-        "pax": 1,
-        "channel": "Direto",
-        "balance": 0
-      },
-      {
         "name": "Julia Prado",
         "room": "1201",
         "time": "21:15",
