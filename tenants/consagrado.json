@@ -174,12 +174,12 @@
   },
   "pms": {
     "scenario": "12 de dezembro de 2026",
-    "occupancy": 85,
+    "occupancy": 56,
     "adr": 318,
-    "revpar": 270,
-    "arrivals": 14,
-    "departures": 11,
-    "inHouse": 134,
+    "revpar": 179,
+    "arrivals": 9,
+    "departures": 3,
+    "inHouse": 92,
     "rooms": [
       {
         "number": "101",
@@ -744,24 +744,8 @@
     ],
     "arrivalsList": [
       {
-        "name": "Helena Prado",
-        "room": "201",
-        "time": "14:30",
-        "pax": 2,
-        "channel": "Direto",
-        "balance": 0
-      },
-      {
-        "name": "Bruno Salles",
-        "room": "109",
-        "time": "14:45",
-        "pax": 1,
-        "channel": "Booking.com",
-        "balance": 0
-      },
-      {
         "name": "Carla Menezes",
-        "room": "316",
+        "room": "416",
         "time": "15:00",
         "pax": 2,
         "channel": "Expedia",
@@ -769,7 +753,7 @@
       },
       {
         "name": "Diego Farias",
-        "room": "405",
+        "room": "516",
         "time": "15:15",
         "pax": 2,
         "channel": "Direto",
@@ -782,30 +766,6 @@
         "pax": 1,
         "channel": "Decolar",
         "balance": 0
-      },
-      {
-        "name": "Família Assis",
-        "room": "210",
-        "time": "16:30",
-        "pax": 4,
-        "channel": "Direto",
-        "balance": 1490
-      },
-      {
-        "name": "Rafael Nunes",
-        "room": "104",
-        "time": "17:00",
-        "pax": 2,
-        "channel": "Booking.com",
-        "balance": 0
-      },
-      {
-        "name": "Clara Mota",
-        "room": "213",
-        "time": "17:15",
-        "pax": 2,
-        "channel": "Direto",
-        "balance": 320
       },
       {
         "name": "Pe. João Batista",
@@ -844,14 +804,6 @@
         "groupId": "romaria-taubate"
       },
       {
-        "name": "Teresa Cunha",
-        "room": "112",
-        "time": "18:00",
-        "pax": 2,
-        "channel": "Direto",
-        "balance": 0
-      },
-      {
         "name": "Marcos Lima",
         "room": "515",
         "time": "18:10",
@@ -863,44 +815,29 @@
     ],
     "departuresList": [
       {
-        "name": "Rafael Nunes",
-        "room": "104",
-        "time": "11:00",
-        "status": "Aguardando",
-        "balance": 0
-      },
-      {
-        "name": "Clara Mota",
-        "room": "213",
-        "time": "11:15",
-        "status": "Aguardando",
-        "balance": 180
-      },
-      {
-        "name": "Família Assis",
-        "room": "210",
-        "time": "11:30",
-        "status": "Aguardando",
-        "balance": 0
-      },
-      {
-        "name": "Marina Duarte",
-        "room": "304",
-        "time": "12:00",
-        "status": "Aguardando",
-        "balance": 648
-      },
-      {
         "name": "Helena Prado",
-        "room": "201",
-        "time": "12:00",
+        "room": "416",
+        "time": "11:00",
+        "pax": 2,
+        "channel": "Direto",
         "status": "Aguardando",
         "balance": 0
       },
       {
-        "name": "Bruno Salles",
-        "room": "109",
+        "name": "Rafael Nunes",
+        "room": "512",
+        "time": "11:30",
+        "pax": 1,
+        "channel": "Booking.com",
+        "status": "Aguardando",
+        "balance": 0
+      },
+      {
+        "name": "Teresa Cunha",
+        "room": "516",
         "time": "12:00",
+        "pax": 2,
+        "channel": "Direto",
         "status": "Aguardando",
         "balance": 0
       }
@@ -1003,7 +940,7 @@
       {
         "type": "warning",
         "title": "Romaria de Taubaté no hotel",
-        "text": "2 ônibus, 86 peregrinos e 44 quartos. Check-in de grupo concluído."
+        "text": "2 ônibus, 86 peregrinos e 42 quartos. Check-in de grupo concluído."
       },
       {
         "type": "danger",
@@ -1012,7 +949,7 @@
       },
       {
         "type": "info",
-        "title": "Orçamento da Ferragem Santa Rita",
+        "title": "Orçamento da Casa Brasil",
         "text": "R$ 400 para o ar-condicionado do 304, aguardando aprovação."
       },
       {
@@ -1123,6 +1060,15 @@
   "groups": [
     {
       "id": "romaria-taubate",
+      "billing": {
+        "total": 36000,
+        "paid": 36000,
+        "dueDate": "2026-12-12",
+        "installments": [
+          { "label": "Sinal (60%)", "amount": 21600, "dueDate": "2026-10-15", "status": "pago" },
+          { "label": "Saldo na chegada", "amount": 14400, "dueDate": "2026-12-12", "status": "pago" }
+        ]
+      },
       "name": "Romaria de Taubaté",
       "short": "Taubaté",
       "parish": "Catedral de Taubaté",
@@ -1134,8 +1080,8 @@
       "etaMinutes": 0,
       "progress": 100,
       "pax": 86,
-      "rooms": 44,
-      "roomsReady": 44,
+      "rooms": 42,
+      "roomsReady": 42,
       "checkedIn": 86,
       "busCount": 2,
       "driver": "José Carlos",
@@ -1150,45 +1096,149 @@
           "name": "Pe. João Batista",
           "room": "202",
           "phone": "(12) 98888-1111",
-          "status": "No hotel"
+          "status": "No hotel",
+          "id": "pax-romaria-taubate-1",
+          "family": "Batista",
+          "type": "adulto",
+          "age": "",
+          "doc": "",
+          "need": "",
+          "notes": ""
         },
         {
           "name": "Marina Duarte",
           "room": "304",
           "phone": "(12) 98888-1212",
-          "status": "No hotel"
+          "status": "No hotel",
+          "id": "pax-romaria-taubate-2",
+          "family": "Duarte",
+          "type": "adulto",
+          "age": "",
+          "doc": "",
+          "need": "",
+          "notes": ""
         },
         {
           "name": "Luciana Reis",
           "room": "203",
           "phone": "(12) 98888-1313",
-          "status": "No hotel"
+          "status": "No hotel",
+          "id": "pax-romaria-taubate-3",
+          "family": "Reis",
+          "type": "adulto",
+          "age": "",
+          "doc": "",
+          "need": "",
+          "notes": ""
         },
         {
           "name": "Pedro Alves",
           "room": "204",
           "phone": "(12) 98888-1414",
-          "status": "No hotel"
+          "status": "No hotel",
+          "id": "pax-romaria-taubate-4",
+          "family": "Alves",
+          "type": "adulto",
+          "age": "",
+          "doc": "",
+          "need": "",
+          "notes": ""
         },
         {
           "name": "Ana Clara",
           "room": "205",
           "phone": "(12) 98888-1515",
-          "status": "No hotel"
+          "status": "No hotel",
+          "id": "pax-romaria-taubate-5",
+          "family": "Clara",
+          "type": "adulto",
+          "age": "",
+          "doc": "",
+          "need": "",
+          "notes": ""
         }
-      ]
+      ],
+      "schedule": [
+        {
+          "time": "06:30",
+          "label": "Café da manhã"
+        },
+        {
+          "time": "19:00",
+          "label": "Missa no Santuário (confirmar na recepção)"
+        },
+        {
+          "time": "13/12 · 15:00",
+          "label": "Retorno do ônibus"
+        }
+      ],
+      "roomNumbers": [
+        "101",
+        "102",
+        "103",
+        "104",
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110",
+        "111",
+        "112",
+        "113",
+        "115",
+        "116",
+        "201",
+        "202",
+        "203",
+        "204",
+        "205",
+        "206",
+        "207",
+        "208",
+        "209",
+        "210",
+        "211",
+        "212",
+        "213",
+        "214",
+        "215",
+        "216",
+        "301",
+        "302",
+        "303",
+        "304",
+        "305",
+        "306",
+        "307",
+        "409",
+        "410",
+        "411",
+        "413"
+      ],
+      "checkin": "2026-12-12",
+      "checkout": "2026-12-14"
     },
     {
       "id": "romaria-santa-rita",
+      "billing": {
+        "total": 15960,
+        "paid": 0,
+        "dueDate": "2026-10-15",
+        "installments": [
+          { "label": "Sinal", "amount": 7060, "dueDate": "2026-10-15", "status": "atrasado" },
+          { "label": "Saldo na chegada", "amount": 8900, "dueDate": "2026-12-12", "status": "pendente" }
+        ]
+      },
       "name": "Romaria Santa Rita",
       "short": "Santa Rita",
       "parish": "Paróquia Santa Rita",
       "city": "Lorena, SP",
       "origin": "Lorena",
-      "distanceKm": 68,
+      "distanceKm": 20,
       "status": "Em rota",
       "eta": "15:40",
-      "etaMinutes": 38,
+      "etaMinutes": 7,
       "progress": 64,
       "pax": 38,
       "rooms": 19,
@@ -1207,45 +1257,122 @@
           "name": "Dona Cida",
           "room": "211",
           "phone": "(12) 98888-2121",
-          "status": "Em rota"
+          "status": "Em rota",
+          "id": "pax-romaria-santa-rita-1",
+          "family": "Cida",
+          "type": "adulto",
+          "age": "",
+          "doc": "",
+          "need": "",
+          "notes": ""
         },
         {
           "name": "Joana Ribeiro",
           "room": "212",
           "phone": "(12) 98888-2222",
-          "status": "Em rota"
+          "status": "Em rota",
+          "id": "pax-romaria-santa-rita-2",
+          "family": "Ribeiro",
+          "type": "adulto",
+          "age": "",
+          "doc": "",
+          "need": "",
+          "notes": ""
         },
         {
           "name": "Carlos Eduardo",
           "room": "215",
           "phone": "(12) 98888-2323",
-          "status": "Em rota"
+          "status": "Em rota",
+          "id": "pax-romaria-santa-rita-3",
+          "family": "Eduardo",
+          "type": "adulto",
+          "age": "",
+          "doc": "",
+          "need": "",
+          "notes": ""
         },
         {
           "name": "Márcia Lopes",
           "room": "216",
           "phone": "(12) 98888-2424",
-          "status": "Em rota"
+          "status": "Em rota",
+          "id": "pax-romaria-santa-rita-4",
+          "family": "Lopes",
+          "type": "adulto",
+          "age": "",
+          "doc": "",
+          "need": "",
+          "notes": ""
         },
         {
           "name": "Sebastião Lima",
           "room": "301",
           "phone": "(12) 98888-2525",
-          "status": "Em rota"
+          "status": "Em rota",
+          "id": "pax-romaria-santa-rita-5",
+          "family": "Lima",
+          "type": "adulto",
+          "age": "",
+          "doc": "",
+          "need": "",
+          "notes": ""
         }
-      ]
+      ],
+      "schedule": [
+        {
+          "time": "06:30",
+          "label": "Café da manhã"
+        },
+        {
+          "time": "19:00",
+          "label": "Missa no Santuário"
+        }
+      ],
+      "roomNumbers": [
+        "309",
+        "310",
+        "311",
+        "312",
+        "313",
+        "314",
+        "315",
+        "316",
+        "401",
+        "402",
+        "403",
+        "404",
+        "405",
+        "406",
+        "407",
+        "408",
+        "412",
+        "414",
+        "415"
+      ],
+      "checkin": "2026-12-12",
+      "checkout": "2026-12-14"
     },
     {
       "id": "romaria-motoristas",
+      "billing": {
+        "total": 9900,
+        "paid": 9900,
+        "dueDate": "2026-11-15",
+        "installments": [
+          { "label": "Sinal", "amount": 3960, "dueDate": "2026-10-15", "status": "pago" },
+          { "label": "Saldo", "amount": 5940, "dueDate": "2026-11-15", "status": "pago" }
+        ]
+      },
       "name": "Romaria dos Motoristas",
       "short": "Motoristas",
       "parish": "Santuário Nacional",
       "city": "Guaratinguetá, SP",
       "origin": "Guaratinguetá",
-      "distanceKm": 18,
+      "distanceKm": 6,
       "status": "Programada",
-      "eta": "18:10",
-      "etaMinutes": 96,
+      "eta": "15:40",
+      "etaMinutes": 7,
       "progress": 12,
       "pax": 22,
       "rooms": 11,
@@ -1264,39 +1391,101 @@
           "name": "Sebastião Rocha",
           "room": "514",
           "phone": "(12) 98888-3131",
-          "status": "Programada"
+          "status": "Programada",
+          "id": "pax-romaria-motoristas-1",
+          "family": "Rocha",
+          "type": "adulto",
+          "age": "",
+          "doc": "",
+          "need": "",
+          "notes": ""
         },
         {
           "name": "Marcos Lima",
           "room": "515",
           "phone": "(12) 98888-3030",
-          "status": "Programada"
+          "status": "Programada",
+          "id": "pax-romaria-motoristas-2",
+          "family": "Lima",
+          "type": "adulto",
+          "age": "",
+          "doc": "",
+          "need": "",
+          "notes": ""
         },
         {
           "name": "José Carlos",
           "room": "516",
           "phone": "(12) 98888-3232",
-          "status": "Programada"
+          "status": "Programada",
+          "id": "pax-romaria-motoristas-3",
+          "family": "Carlos",
+          "type": "adulto",
+          "age": "",
+          "doc": "",
+          "need": "",
+          "notes": ""
         },
         {
           "name": "Paulo Vieira",
           "room": "206",
           "phone": "(12) 98888-3333",
-          "status": "Programada"
+          "status": "Programada",
+          "id": "pax-romaria-motoristas-4",
+          "family": "Vieira",
+          "type": "adulto",
+          "age": "",
+          "doc": "",
+          "need": "",
+          "notes": ""
         }
-      ]
+      ],
+      "schedule": [
+        {
+          "time": "06:30",
+          "label": "Café da manhã"
+        },
+        {
+          "time": "19:00",
+          "label": "Missa no Santuário"
+        }
+      ],
+      "roomNumbers": [
+        "501",
+        "502",
+        "503",
+        "504",
+        "505",
+        "506",
+        "507",
+        "508",
+        "509",
+        "510",
+        "511"
+      ],
+      "checkin": "2026-12-12",
+      "checkout": "2026-12-14"
     },
     {
       "id": "familia-assis",
+      "billing": {
+        "total": 3000,
+        "paid": 900,
+        "dueDate": "2026-12-12",
+        "installments": [
+          { "label": "Sinal", "amount": 900, "dueDate": "2026-10-15", "status": "pago" },
+          { "label": "Saldo na chegada", "amount": 2100, "dueDate": "2026-12-12", "status": "pendente" }
+        ]
+      },
       "name": "Família Assis",
       "short": "Família Assis",
       "parish": "—",
       "city": "Pouso Alegre, MG",
       "origin": "Pouso Alegre",
-      "distanceKm": 212,
+      "distanceKm": 169,
       "status": "Em rota",
-      "eta": "16:30",
-      "etaMinutes": 22,
+      "eta": "16:45",
+      "etaMinutes": 72,
       "progress": 48,
       "pax": 7,
       "rooms": 3,
@@ -1315,21 +1504,59 @@
           "name": "Rafael Assis",
           "room": "210",
           "phone": "(12) 98888-4040",
-          "status": "Em rota"
+          "status": "Em rota",
+          "id": "pax-familia-assis-1",
+          "family": "Assis",
+          "type": "adulto",
+          "age": "",
+          "doc": "",
+          "need": "",
+          "notes": ""
         },
         {
           "name": "Beatriz Assis",
           "room": "210",
           "phone": "(12) 98888-4141",
-          "status": "Em rota"
+          "status": "Em rota",
+          "id": "pax-familia-assis-2",
+          "family": "Assis",
+          "type": "adulto",
+          "age": "",
+          "doc": "",
+          "need": "",
+          "notes": ""
         },
         {
           "name": "Lucas Assis",
           "room": "210",
           "phone": "(12) 98888-4242",
-          "status": "Em rota"
+          "status": "Em rota",
+          "id": "pax-familia-assis-3",
+          "family": "Assis",
+          "type": "adulto",
+          "age": "",
+          "doc": "",
+          "need": "",
+          "notes": ""
         }
-      ]
+      ],
+      "schedule": [
+        {
+          "time": "06:30",
+          "label": "Café da manhã"
+        },
+        {
+          "time": "19:00",
+          "label": "Missa no Santuário"
+        }
+      ],
+      "roomNumbers": [
+        "513",
+        "514",
+        "515"
+      ],
+      "checkin": "2026-12-12",
+      "checkout": "2026-12-14"
     }
   ],
   "engineering": {
@@ -1338,16 +1565,146 @@
     "pending": 1020,
     "suppliers": [
       {
-        "id": "ferragem-santa-rita",
-        "name": "Ferragem Santa Rita",
-        "category": "Ferragens, elétrica, hidráulica e construção",
-        "address": "Rua Santa Rita, 90 · Aparecida, SP",
-        "phone": "(12) 3105-1091",
-        "whatsapp": "5512981958256",
-        "email": "contato@ferragenssantarita.com.br",
-        "since": "1996",
-        "delivery": "Aparecida, Potim, Roseira, Guaratinguetá e Moreira César",
-        "note": "Materiais de construção, ferragens, elétrica e hidráulica. Entrega na região."
+        "id": "casa-brasil",
+        "name": "Casa Brasil",
+        "legalName": "Casa Brasil Materiais de Construção Ltda.",
+        "category": "Materiais de construção, ferragens, elétrica, hidráulica e tintas",
+        "cnpj": "12.345.678/0001-90",
+        "address": "Av. Dr. Júlio Prestes, 850 – Aparecida, SP",
+        "phone": "(12) 3105-2200",
+        "whatsapp": "5512990000000",
+        "email": "comercial@casabrasil.demo",
+        "contact": "Marcos Vieira – Comercial",
+        "since": "2004",
+        "delivery": "Aparecida, Potim, Roseira, Guaratinguetá e Lorena",
+        "paymentTerms": "Pix, boleto 28 dias e cartão corporativo",
+        "minimumOrder": 250,
+        "leadTime": "24h na região; 48h para itens sob encomenda",
+        "hours": "Seg–Sex 7h30–18h; Sáb 8h–12h",
+        "rating": 4.7,
+        "note": "Loja completa para manutenção hoteleira: elétrica, hidráulica, ferragens, tintas e acabamento. Entrega programada e atendimento comercial dedicado.",
+        "products": [
+          {
+            "id": "prod-cb-001",
+            "sku": "CB-EL-001",
+            "barcode": "7891234500015",
+            "name": "Cabo flexível 2,5 mm² – rolo 100 m",
+            "category": "Elétrica",
+            "unit": "rolo",
+            "price": 189.9,
+            "stock": 12,
+            "leadTime": "24h",
+            "description": "Cabo flexível 750 V, cor azul, para circuitos de tomadas e iluminação."
+          },
+          {
+            "id": "prod-cb-002",
+            "sku": "CB-EL-002",
+            "barcode": "7891234500022",
+            "name": "Disjuntor bipolar 40 A",
+            "category": "Elétrica",
+            "unit": "un",
+            "price": 42.9,
+            "stock": 30,
+            "leadTime": "24h",
+            "description": "Disjuntor termomagnético bipolar, curva C, 40 A."
+          },
+          {
+            "id": "prod-cb-003",
+            "sku": "CB-HI-001",
+            "barcode": "7891234500039",
+            "name": "Torneira de mesa 1/2 – metal",
+            "category": "Hidráulica",
+            "unit": "un",
+            "price": 79.9,
+            "stock": 18,
+            "leadTime": "24h",
+            "description": "Torneira cromada para banheiro, acabamento metal."
+          },
+          {
+            "id": "prod-cb-004",
+            "sku": "CB-HI-002",
+            "barcode": "7891234500046",
+            "name": "Sifão sanfonado universal",
+            "category": "Hidráulica",
+            "unit": "un",
+            "price": 24.9,
+            "stock": 25,
+            "leadTime": "24h",
+            "description": "Sifão flexível para pia e lavatório, com anel de vedação."
+          },
+          {
+            "id": "prod-cb-005",
+            "sku": "CB-TI-001",
+            "barcode": "7891234500053",
+            "name": "Tinta acrílica premium 18 L",
+            "category": "Tintas",
+            "unit": "lata",
+            "price": 289.9,
+            "stock": 8,
+            "leadTime": "48h",
+            "description": "Tinta acrílica fosca para interior, cor branco gelo."
+          },
+          {
+            "id": "prod-cb-006",
+            "sku": "CB-FE-001",
+            "barcode": "7891234500060",
+            "name": "Fechadura eletrônica de sobrepor",
+            "category": "Ferragens",
+            "unit": "un",
+            "price": 549,
+            "stock": 4,
+            "leadTime": "48h",
+            "description": "Fechadura com cartão e senha, bateria e manual."
+          },
+          {
+            "id": "prod-cb-007",
+            "sku": "CB-EL-003",
+            "barcode": "7891234500077",
+            "name": "Lâmpada LED 9 W E27",
+            "category": "Elétrica",
+            "unit": "un",
+            "price": 12.9,
+            "stock": 80,
+            "leadTime": "24h",
+            "description": "Lâmpada LED branco neutro, soquete E27, 9 W."
+          },
+          {
+            "id": "prod-cb-008",
+            "sku": "CB-HI-003",
+            "barcode": "7891234500084",
+            "name": "Kit reparo caixa acrílica",
+            "category": "Hidráulica",
+            "unit": "kit",
+            "price": 64.5,
+            "stock": 10,
+            "leadTime": "24h",
+            "description": "Kit com válvula, boia e vedação para caixa acrílica."
+          },
+          {
+            "id": "prod-cb-009",
+            "sku": "CB-CO-001",
+            "barcode": "7891234500091",
+            "name": "Cimento CP II 50 kg",
+            "category": "Construção",
+            "unit": "saco",
+            "price": 39.9,
+            "stock": 60,
+            "leadTime": "24h",
+            "description": "Cimento Portland composto CP II, saco de 50 kg."
+          },
+          {
+            "id": "prod-cb-010",
+            "sku": "CB-CO-002",
+            "barcode": "7891234500107",
+            "name": "Areia média lavada 20 kg",
+            "category": "Construção",
+            "unit": "saco",
+            "price": 18.9,
+            "stock": 40,
+            "leadTime": "24h",
+            "description": "Areia média lavada para argamassa e reparos."
+          }
+        ]
       },
       {
         "id": "clima-vale",
@@ -1358,7 +1715,6 @@
         "whatsapp": "5512900000000",
         "email": "contato@climavale.demo",
         "since": "2018",
-        "rating": 4.6,
         "delivery": "Aparecida e região",
         "note": "Manutenção preventiva e corretiva de splits."
       },
@@ -1371,7 +1727,6 @@
         "whatsapp": "5512900000001",
         "email": "contato@hidraulicaserra.demo",
         "since": "2014",
-        "rating": 4.7,
         "delivery": "Vale do Paraíba",
         "note": "Reparos de box, sifões e vazamentos."
       },
@@ -1384,7 +1739,6 @@
         "whatsapp": "5512900000002",
         "email": "contato@atlas.demo",
         "since": "2009",
-        "rating": 4.5,
         "delivery": "Região Sudeste",
         "note": "Manutenção de elevadores e laudos."
       }
@@ -1417,7 +1771,7 @@
         "source": "PMS · recepção",
         "openedBy": "Ana",
         "openedAt": "2026-12-12T07:55:00-03:00",
-        "supplierId": "ferragem-santa-rita",
+        "supplierId": "casa-brasil",
         "cost": 480,
         "sla": "6h",
         "taskId": null
@@ -1475,8 +1829,8 @@
       {
         "id": "OR-9001",
         "ticketId": "FC-1042",
-        "supplierId": "ferragem-santa-rita",
-        "supplier": "Ferragem Santa Rita",
+        "supplierId": "casa-brasil",
+        "supplier": "Casa Brasil",
         "items": [
           {
             "label": "Capacitor 35 uF",
@@ -1521,8 +1875,8 @@
       {
         "id": "OR-9003",
         "ticketId": "FC-1043",
-        "supplierId": "ferragem-santa-rita",
-        "supplier": "Ferragem Santa Rita",
+        "supplierId": "casa-brasil",
+        "supplier": "Casa Brasil",
         "items": [
           {
             "label": "Fechadura eletrônica",
@@ -1567,8 +1921,8 @@
       {
         "id": "OR-9005",
         "ticketId": "FC-1045",
-        "supplierId": "ferragem-santa-rita",
-        "supplier": "Ferragem Santa Rita",
+        "supplierId": "casa-brasil",
+        "supplier": "Casa Brasil",
         "items": [],
         "total": 0,
         "leadTime": "",
@@ -1582,7 +1936,7 @@
         "id": "OC-501",
         "ticketId": "FC-1043",
         "quoteId": "OR-9003",
-        "supplier": "Ferragem Santa Rita",
+        "supplier": "Casa Brasil",
         "total": 480,
         "status": "pending",
         "createdAt": "2026-12-12T08:30:00-03:00",
@@ -1610,24 +1964,64 @@
   },
   "staff": [
     {
+      "id": "staff-1",
       "name": "Ana",
-      "role": "Recepção"
+      "role": "Recepção",
+      "shift": "Manhã",
+      "phone": "(12) 98888-0101",
+      "email": "ana@hotelconsagrado.demo",
+      "status": "Ativo",
+      "notes": ""
     },
     {
+      "id": "staff-2",
       "name": "Bia",
-      "role": "Governança"
+      "role": "Governança",
+      "shift": "Manhã",
+      "phone": "(12) 98888-0102",
+      "email": "bia@hotelconsagrado.demo",
+      "status": "Ativo",
+      "notes": ""
     },
     {
+      "id": "staff-3",
       "name": "Tiago",
-      "role": "Manutenção"
+      "role": "Manutenção",
+      "shift": "Tarde",
+      "phone": "(12) 98888-0103",
+      "email": "tiago@hotelconsagrado.demo",
+      "status": "Ativo",
+      "notes": ""
     },
     {
+      "id": "staff-4",
       "name": "Marcos",
-      "role": "Reservas"
+      "role": "Reservas",
+      "shift": "Manhã",
+      "phone": "(12) 98888-0104",
+      "email": "marcos@hotelconsagrado.demo",
+      "status": "Ativo",
+      "notes": ""
     },
     {
+      "id": "staff-5",
       "name": "Camila",
-      "role": "Diretoria"
+      "role": "Diretoria",
+      "shift": "Diretoria",
+      "phone": "(12) 98888-0105",
+      "email": "camila@hotelconsagrado.demo",
+      "status": "Ativo",
+      "notes": ""
+    },
+    {
+      "id": "staff-6",
+      "name": "Carla",
+      "role": "Governança",
+      "shift": "Tarde",
+      "phone": "(12) 98888-0106",
+      "email": "carla@hotelconsagrado.demo",
+      "status": "Ativo",
+      "notes": ""
     }
   ],
   "ai": {
@@ -1641,7 +2035,7 @@
   },
   "keys": {
     "cabinet": "Quadro da recepção · 80 posições",
-    "reader": "Leitor UHF RFID · 4 antenas",
+    "reader": "Quadro UHF RFID multiplexado · simulado",
     "scanner": "Scanner USB HID · teclado",
     "digital": [
       {
@@ -1681,6 +2075,774 @@
         "label": "Chave 104 em atraso",
         "detail": "Check-out às 11h · não devolvida",
         "tone": "danger"
+      }
+    ]
+  },
+  "finance": {
+    "period": "Dezembro 2026",
+    "budget": 420000,
+    "openingBalance": 185000,
+    "pix": {
+      "key": "financeiro@hotelconsagrado.demo",
+      "holder": "Hotel Consagrado",
+      "bank": "Banco do Brasil"
+    },
+    "costCenters": [
+      "Operação do hotel",
+      "Alimentos e bebidas",
+      "Manutenção",
+      "Comercial",
+      "Administrativo"
+    ],
+    "budgets": [
+      {
+        "category": "Folha e encargos",
+        "budget": 170000
+      },
+      {
+        "category": "Energia, água e gás",
+        "budget": 45000
+      },
+      {
+        "category": "Lavanderia",
+        "budget": 28000
+      },
+      {
+        "category": "Alimentos e bebidas",
+        "budget": 55000
+      },
+      {
+        "category": "Manutenção",
+        "budget": 40000
+      },
+      {
+        "category": "Comissões e canais",
+        "budget": 30000
+      },
+      {
+        "category": "Impostos e taxas",
+        "budget": 25000
+      },
+      {
+        "category": "Administrativo e TI",
+        "budget": 17000
+      },
+      {
+        "category": "Comercial e marketing",
+        "budget": 10000
+      }
+    ],
+    "suppliers": [
+      {
+        "id": "casa-brasil",
+        "name": "Casa Brasil",
+        "category": "Materiais de construção e manutenção",
+        "contact": "Marcos Vieira",
+        "phone": "(12) 3105-2200",
+        "whatsapp": "5512990000000",
+        "email": "comercial@casabrasil.demo",
+        "cnpj": "12.345.678/0001-90",
+        "status": "ativo",
+        "since": "2004",
+        "note": "Fornecedor completo de materiais, ferragens, elétrica, hidráulica e tintas.",
+        "demo": true
+      },
+      {
+        "id": "hidraulica-serra",
+        "name": "Hidráulica Serra",
+        "category": "Hidráulica",
+        "contact": "Atendimento",
+        "phone": "(12) 3000-0001",
+        "whatsapp": "5512900000001",
+        "email": "contato@hidraulicaserra.demo",
+        "status": "ativo",
+        "since": "2014",
+        "note": "Reparos de box, sifões e vazamentos.",
+        "demo": true
+      },
+      {
+        "id": "clima-vale",
+        "name": "Clima Vale",
+        "category": "Climatização",
+        "contact": "Atendimento",
+        "phone": "(12) 3000-0000",
+        "whatsapp": "5512900000000",
+        "email": "contato@climavale.demo",
+        "status": "ativo",
+        "since": "2018",
+        "note": "Manutenção preventiva e corretiva de splits.",
+        "demo": true
+      },
+      {
+        "id": "elevadores-atlas",
+        "name": "Elevadores Atlas",
+        "category": "Elevadores",
+        "contact": "Plantão",
+        "phone": "(12) 3000-0002",
+        "whatsapp": "5512900000002",
+        "email": "contato@atlas.demo",
+        "status": "ativo",
+        "since": "2009",
+        "note": "Manutenção de elevadores e laudos.",
+        "demo": true
+      },
+      {
+        "id": "lavanderia-bom-jesus",
+        "name": "Lavanderia Bom Jesus",
+        "category": "Lavanderia",
+        "contact": "Rogério",
+        "phone": "(12) 3000-0010",
+        "whatsapp": "5512900000010",
+        "email": "contato@lavanderiabomjesus.demo",
+        "status": "ativo",
+        "since": "2020",
+        "note": "Enxoval, toalhas e roupa de cama.",
+        "demo": true
+      },
+      {
+        "id": "distribuidora-vale",
+        "name": "Distribuidora Vale",
+        "category": "Alimentos e bebidas",
+        "contact": "Central",
+        "phone": "(12) 3000-0011",
+        "whatsapp": "5512900000011",
+        "email": "contato@distribuidoravale.demo",
+        "status": "ativo",
+        "since": "2017",
+        "note": "Mercearia, bebidas e materiais de limpeza.",
+        "demo": true
+      },
+      {
+        "id": "gas-vale",
+        "name": "Gás Vale",
+        "category": "Energia, água e gás",
+        "contact": "Central",
+        "phone": "(12) 3000-0012",
+        "whatsapp": "5512900000012",
+        "email": "contato@gasvale.demo",
+        "status": "ativo",
+        "since": "2015",
+        "note": "Gás GLP e botijões.",
+        "demo": true
+      },
+      {
+        "id": "cafe-do-vale",
+        "name": "Café do Vale",
+        "category": "Alimentos e bebidas",
+        "contact": "Central",
+        "phone": "(12) 3000-0013",
+        "whatsapp": "5512900000013",
+        "email": "contato@cafedovale.demo",
+        "status": "ativo",
+        "since": "2019",
+        "note": "Café, pães e insumos do café da manhã.",
+        "demo": true
+      },
+      {
+        "id": "tech-hospede",
+        "name": "Tech Hóspede",
+        "category": "Administrativo e TI",
+        "contact": "Suporte",
+        "phone": "(12) 3000-0014",
+        "whatsapp": "5512900000014",
+        "email": "contato@techhospede.demo",
+        "status": "ativo",
+        "since": "2024",
+        "note": "Licenças, rede e suporte do PMS.",
+        "demo": true
+      },
+      {
+        "id": "colchoes-serra",
+        "name": "Colchões Serra",
+        "category": "Manutenção",
+        "contact": "Vendas",
+        "phone": "(12) 3000-0015",
+        "whatsapp": "5512900000015",
+        "email": "contato@colchoesserra.demo",
+        "status": "prospect",
+        "since": "2026",
+        "note": "Orçamento de colchões em avaliação.",
+        "demo": true
+      }
+    ],
+    "purchaseOrders": [
+      {
+        "id": "OC-501",
+        "supplierId": "casa-brasil",
+        "supplier": "Casa Brasil",
+        "description": "Fechadura do quarto 512",
+        "category": "Manutenção",
+        "costCenter": "Manutenção",
+        "total": 480,
+        "status": "aprovado",
+        "source": "manutencao",
+        "ticketId": "FC-1043",
+        "createdAt": "2026-12-12T08:30:00-03:00",
+        "delivery": "13/12",
+        "approvedBy": "Camila",
+        "note": "Compra aprovada na Diretoria."
+      },
+      {
+        "id": "OC-502",
+        "supplierId": "hidraulica-serra",
+        "supplier": "Hidráulica Serra",
+        "description": "Reparo do box do quarto 208",
+        "category": "Manutenção",
+        "costCenter": "Manutenção",
+        "total": 350,
+        "status": "pago",
+        "source": "manutencao",
+        "ticketId": "FC-1044",
+        "createdAt": "2026-12-12T09:30:00-03:00",
+        "delivery": "12/12",
+        "approvedBy": "Camila",
+        "note": "Material recebido pela manutenção."
+      },
+      {
+        "id": "OC-503",
+        "supplierId": "lavanderia-bom-jesus",
+        "supplier": "Lavanderia Bom Jesus",
+        "description": "Enxoval da semana 49",
+        "category": "Lavanderia",
+        "costCenter": "Operação do hotel",
+        "total": 8950,
+        "status": "aguardando",
+        "source": "compras",
+        "ticketId": null,
+        "createdAt": "2026-12-12T07:10:00-03:00",
+        "delivery": "15/12",
+        "approvedBy": null,
+        "note": "Aguardando aprovação da Diretoria."
+      },
+      {
+        "id": "OC-504",
+        "supplierId": "gas-vale",
+        "supplier": "Gás Vale",
+        "description": "Gás GLP · 4 botijões",
+        "category": "Energia, água e gás",
+        "costCenter": "Operação do hotel",
+        "total": 3180,
+        "status": "recebido",
+        "source": "compras",
+        "ticketId": null,
+        "createdAt": "2026-12-11T16:40:00-03:00",
+        "delivery": "14/12",
+        "approvedBy": "Camila",
+        "note": "Reposição do estoque da cozinha."
+      },
+      {
+        "id": "OC-505",
+        "supplierId": "distribuidora-vale",
+        "supplier": "Distribuidora Vale",
+        "description": "Materiais de limpeza e descartáveis",
+        "category": "Lavanderia",
+        "costCenter": "Operação do hotel",
+        "total": 2760,
+        "status": "pago",
+        "source": "compras",
+        "ticketId": null,
+        "createdAt": "2026-12-09T10:20:00-03:00",
+        "delivery": "11/12",
+        "approvedBy": "Camila",
+        "note": "Conferido pela governança."
+      },
+      {
+        "id": "OC-506",
+        "supplierId": "cafe-do-vale",
+        "supplier": "Café do Vale",
+        "description": "Café e insumos do café da manhã",
+        "category": "Alimentos e bebidas",
+        "costCenter": "Alimentos e bebidas",
+        "total": 6200,
+        "status": "pago",
+        "source": "compras",
+        "ticketId": null,
+        "createdAt": "2026-12-05T09:00:00-03:00",
+        "delivery": "08/12",
+        "approvedBy": "Camila",
+        "note": "Nota 4380 paga."
+      },
+      {
+        "id": "OC-507",
+        "supplierId": "colchoes-serra",
+        "supplier": "Colchões Serra",
+        "description": "8 colchões queen para o 4º andar",
+        "category": "Manutenção",
+        "costCenter": "Manutenção",
+        "total": 12400,
+        "status": "aguardando",
+        "source": "compras",
+        "ticketId": null,
+        "createdAt": "2026-12-12T11:05:00-03:00",
+        "delivery": "22/12",
+        "approvedBy": null,
+        "note": "Aguardando aprovação da Diretoria."
+      },
+      {
+        "id": "OC-508",
+        "supplierId": "tech-hospede",
+        "supplier": "Tech Hóspede",
+        "description": "Licenças e suporte do PMS · dezembro",
+        "category": "Administrativo e TI",
+        "costCenter": "Administrativo",
+        "total": 2490,
+        "status": "recebido",
+        "source": "compras",
+        "ticketId": null,
+        "createdAt": "2026-12-10T14:15:00-03:00",
+        "delivery": "20/12",
+        "approvedBy": "Camila",
+        "note": "Renovação mensal."
+      }
+    ],
+    "expenses": [
+      {
+        "id": "DP-1201",
+        "date": "2026-12-05",
+        "due": "2026-12-05",
+        "supplierId": null,
+        "supplier": "Folha interna",
+        "category": "Folha e encargos",
+        "costCenter": "Administrativo",
+        "description": "Folha de dezembro · primeira quinzena",
+        "amount": 92400,
+        "status": "pago",
+        "method": "Transferência",
+        "invoiceId": null,
+        "note": "Pagamento simulado."
+      },
+      {
+        "id": "DP-1202",
+        "date": "2026-12-10",
+        "due": "2026-12-10",
+        "supplierId": null,
+        "supplier": "Energia Vale",
+        "category": "Energia, água e gás",
+        "costCenter": "Operação do hotel",
+        "description": "Energia elétrica · novembro",
+        "amount": 18760,
+        "status": "pago",
+        "method": "Débito automático",
+        "invoiceId": null,
+        "note": "Fatura ilustrativa."
+      },
+      {
+        "id": "DP-1203",
+        "date": "2026-12-10",
+        "due": "2026-12-10",
+        "supplierId": null,
+        "supplier": "Águas do Vale",
+        "category": "Energia, água e gás",
+        "costCenter": "Operação do hotel",
+        "description": "Água e esgoto · novembro",
+        "amount": 4320,
+        "status": "pago",
+        "method": "Boleto",
+        "invoiceId": null,
+        "note": "Fatura ilustrativa."
+      },
+      {
+        "id": "DP-1204",
+        "date": "2026-12-08",
+        "due": "2026-12-08",
+        "supplierId": "casa-brasil",
+        "supplier": "Casa Brasil",
+        "category": "Manutenção",
+        "costCenter": "Manutenção",
+        "description": "Material de reparo predial",
+        "amount": 1850,
+        "status": "pago",
+        "method": "Pix",
+        "invoiceId": null,
+        "note": "Compra de balcão."
+      },
+      {
+        "id": "DP-1205",
+        "date": "2026-12-12",
+        "due": "2026-12-16",
+        "supplierId": "lavanderia-bom-jesus",
+        "supplier": "Lavanderia Bom Jesus",
+        "category": "Lavanderia",
+        "costCenter": "Operação do hotel",
+        "description": "Lavagem extra do fim de semana",
+        "amount": 1280,
+        "status": "aguardando",
+        "method": "Boleto",
+        "invoiceId": null,
+        "note": "Aguardando aprovação."
+      },
+      {
+        "id": "DP-1206",
+        "date": "2026-12-09",
+        "due": "2026-12-09",
+        "supplierId": null,
+        "supplier": "Canais de reserva",
+        "category": "Comissões e canais",
+        "costCenter": "Comercial",
+        "description": "Comissão de canais · novembro",
+        "amount": 6870,
+        "status": "pago",
+        "method": "Transferência",
+        "invoiceId": null,
+        "note": "Relatório ilustrativo."
+      },
+      {
+        "id": "DP-1207",
+        "date": "2026-12-01",
+        "due": "2026-12-07",
+        "supplierId": "tech-hospede",
+        "supplier": "Tech Hóspede",
+        "category": "Administrativo e TI",
+        "costCenter": "Administrativo",
+        "description": "Internet e telefonia · dezembro",
+        "amount": 2490,
+        "status": "atrasado",
+        "method": "Boleto",
+        "invoiceId": null,
+        "note": "Boleto vencido na demonstração."
+      },
+      {
+        "id": "DP-1208",
+        "date": "2026-12-12",
+        "due": "2026-12-20",
+        "supplierId": null,
+        "supplier": "Agência Serra",
+        "category": "Comercial e marketing",
+        "costCenter": "Comercial",
+        "description": "Campanha de fim de ano",
+        "amount": 4500,
+        "status": "aguardando",
+        "method": "Pix",
+        "invoiceId": null,
+        "note": "Aguardando aprovação."
+      },
+      {
+        "id": "DP-1209",
+        "date": "2026-12-11",
+        "due": "2026-12-18",
+        "supplierId": "distribuidora-vale",
+        "supplier": "Distribuidora Vale",
+        "category": "Administrativo e TI",
+        "costCenter": "Administrativo",
+        "description": "Insumos de recepção e escritório",
+        "amount": 1340,
+        "status": "aprovado",
+        "method": "Boleto",
+        "invoiceId": null,
+        "note": "Compra aprovada, aguardando pagamento."
+      },
+      {
+        "id": "DP-1210",
+        "date": "2026-12-06",
+        "due": "2026-12-06",
+        "supplierId": null,
+        "supplier": "Prefeitura",
+        "category": "Impostos e taxas",
+        "costCenter": "Administrativo",
+        "description": "ISS e taxas municipais · novembro",
+        "amount": 5200,
+        "status": "pago",
+        "method": "Débito automático",
+        "invoiceId": null,
+        "note": "Guia ilustrativa."
+      }
+    ],
+    "invoices": [
+      {
+        "id": "NF-4412",
+        "number": "4412",
+        "supplierId": "hidraulica-serra",
+        "supplier": "Hidráulica Serra",
+        "poId": "OC-502",
+        "description": "Reparo do box do quarto 208",
+        "amount": 350,
+        "tax": 0,
+        "issued": "2026-12-10",
+        "due": "2026-12-12",
+        "status": "paga",
+        "file": "nf-4412-hidraulica-serra.pdf",
+        "paidAt": "2026-12-12",
+        "entryId": "L-1010"
+      },
+      {
+        "id": "NF-4398",
+        "number": "4398",
+        "supplierId": "gas-vale",
+        "supplier": "Gás Vale",
+        "poId": "OC-504",
+        "description": "Gás GLP · 4 botijões",
+        "amount": 3180,
+        "tax": 0,
+        "issued": "2026-12-11",
+        "due": "2026-12-18",
+        "status": "conferida",
+        "file": "nf-4398-gas-vale.pdf",
+        "paidAt": null,
+        "entryId": null
+      },
+      {
+        "id": "NF-4405",
+        "number": "4405",
+        "supplierId": "distribuidora-vale",
+        "supplier": "Distribuidora Vale",
+        "poId": "OC-505",
+        "description": "Materiais de limpeza e descartáveis",
+        "amount": 2760,
+        "tax": 0,
+        "issued": "2026-12-09",
+        "due": "2026-12-10",
+        "status": "paga",
+        "file": "nf-4405-distribuidora-vale.pdf",
+        "paidAt": "2026-12-10",
+        "entryId": "L-1009"
+      },
+      {
+        "id": "NF-4380",
+        "number": "4380",
+        "supplierId": "cafe-do-vale",
+        "supplier": "Café do Vale",
+        "poId": "OC-506",
+        "description": "Café e insumos do café da manhã",
+        "amount": 6200,
+        "tax": 0,
+        "issued": "2026-12-05",
+        "due": "2026-12-08",
+        "status": "paga",
+        "file": "nf-4380-cafe-do-vale.pdf",
+        "paidAt": "2026-12-08",
+        "entryId": "L-1005"
+      },
+      {
+        "id": "NF-4420",
+        "number": "4420",
+        "supplierId": "tech-hospede",
+        "supplier": "Tech Hóspede",
+        "poId": "OC-508",
+        "description": "Licenças e suporte do PMS · dezembro",
+        "amount": 2490,
+        "tax": 0,
+        "issued": "2026-12-10",
+        "due": "2026-12-20",
+        "status": "lançada",
+        "file": "nf-4420-tech-hospede.pdf",
+        "paidAt": null,
+        "entryId": null
+      }
+    ],
+    "ledger": [
+      {
+        "id": "L-1001",
+        "date": "2026-12-01",
+        "description": "Recebimento de reservas diretas · semana 48",
+        "debit": "Caixa e bancos",
+        "credit": "Receitas de hospedagem",
+        "amount": 38400,
+        "source": "PMS",
+        "ref": "REC-48"
+      },
+      {
+        "id": "L-1002",
+        "date": "2026-12-02",
+        "description": "Recebimento de reservas de grupo",
+        "debit": "Caixa e bancos",
+        "credit": "Receitas de hospedagem",
+        "amount": 21600,
+        "source": "Romarias",
+        "ref": "REC-GRUPO"
+      },
+      {
+        "id": "L-1012",
+        "date": "2026-12-12",
+        "description": "Recebimento do saldo da Romaria de Taubaté",
+        "debit": "Caixa e bancos",
+        "credit": "Receitas de hospedagem",
+        "amount": 14400,
+        "source": "Romarias",
+        "ref": "REC-GRUPO-TAU"
+      },
+      {
+        "id": "L-1003",
+        "date": "2026-12-05",
+        "description": "Folha de dezembro · primeira quinzena",
+        "debit": "Folha e encargos",
+        "credit": "Caixa e bancos",
+        "amount": 92400,
+        "source": "Despesas",
+        "ref": "DP-1201"
+      },
+      {
+        "id": "L-1004",
+        "date": "2026-12-08",
+        "description": "Material de reparo predial",
+        "debit": "Manutenção",
+        "credit": "Caixa e bancos",
+        "amount": 1850,
+        "source": "Despesas",
+        "ref": "DP-1204"
+      },
+      {
+        "id": "L-1005",
+        "date": "2026-12-08",
+        "description": "Café e insumos do café da manhã",
+        "debit": "Alimentos e bebidas",
+        "credit": "Caixa e bancos",
+        "amount": 6200,
+        "source": "Notas",
+        "ref": "NF-4380"
+      },
+      {
+        "id": "L-1006",
+        "date": "2026-12-09",
+        "description": "Comissão de canais · novembro",
+        "debit": "Comissões e canais",
+        "credit": "Caixa e bancos",
+        "amount": 6870,
+        "source": "Despesas",
+        "ref": "DP-1206"
+      },
+      {
+        "id": "L-1007",
+        "date": "2026-12-10",
+        "description": "Energia elétrica · novembro",
+        "debit": "Energia, água e gás",
+        "credit": "Caixa e bancos",
+        "amount": 18760,
+        "source": "Despesas",
+        "ref": "DP-1202"
+      },
+      {
+        "id": "L-1008",
+        "date": "2026-12-10",
+        "description": "Água e esgoto · novembro",
+        "debit": "Energia, água e gás",
+        "credit": "Caixa e bancos",
+        "amount": 4320,
+        "source": "Despesas",
+        "ref": "DP-1203"
+      },
+      {
+        "id": "L-1009",
+        "date": "2026-12-10",
+        "description": "Materiais de limpeza e descartáveis",
+        "debit": "Lavanderia",
+        "credit": "Caixa e bancos",
+        "amount": 2760,
+        "source": "Notas",
+        "ref": "NF-4405"
+      },
+      {
+        "id": "L-1010",
+        "date": "2026-12-12",
+        "description": "Reparo do box do quarto 208",
+        "debit": "Manutenção",
+        "credit": "Caixa e bancos",
+        "amount": 350,
+        "source": "Notas",
+        "ref": "NF-4412"
+      },
+      {
+        "id": "L-1011",
+        "date": "2026-12-06",
+        "description": "ISS e taxas municipais · novembro",
+        "debit": "Impostos e taxas",
+        "credit": "Caixa e bancos",
+        "amount": 5200,
+        "source": "Despesas",
+        "ref": "DP-1210"
+      }
+    ],
+    "today": "2026-12-12",
+    "incomes": [
+      {
+        "id": "EN-1001",
+        "date": "2026-12-02",
+        "due": "2026-12-02",
+        "source": "Romaria",
+        "reference": "ROM-01",
+        "description": "Sinal da Romaria de Taubaté",
+        "amount": 21600,
+        "status": "recebido",
+        "method": "Pix",
+        "receivedAt": "2026-12-02",
+        "entryId": "L-1002"
+      },
+      {
+        "id": "EN-1007",
+        "date": "2026-12-12",
+        "due": "2026-12-12",
+        "source": "Romaria",
+        "reference": "ROM-01",
+        "description": "Saldo da Romaria de Taubaté",
+        "amount": 14400,
+        "status": "recebido",
+        "method": "Pix",
+        "receivedAt": "2026-12-12",
+        "entryId": "L-1012"
+      },
+      {
+        "id": "EN-1002",
+        "date": "2026-12-01",
+        "due": "2026-12-01",
+        "source": "Reservas",
+        "reference": "SEM-48",
+        "description": "Reservas diretas da semana 48",
+        "amount": 38400,
+        "status": "recebido",
+        "method": "Cartão",
+        "receivedAt": "2026-12-01",
+        "entryId": "L-1001"
+      },
+      {
+        "id": "EN-1003",
+        "date": "2026-12-12",
+        "due": "2026-12-15",
+        "source": "Romaria",
+        "reference": "ROM-02",
+        "description": "Saldo da Romaria Santa Rita",
+        "amount": 8900,
+        "status": "previsto",
+        "method": "Pix",
+        "receivedAt": null,
+        "entryId": null
+      },
+      {
+        "id": "EN-1004",
+        "date": "2026-12-12",
+        "due": "2026-12-18",
+        "source": "Reservas",
+        "reference": "CG-304",
+        "description": "Reserva corporativa do quarto 304",
+        "amount": 3200,
+        "status": "previsto",
+        "method": "Boleto",
+        "receivedAt": null,
+        "entryId": null
+      },
+      {
+        "id": "EN-1005",
+        "date": "2026-12-05",
+        "due": "2026-12-09",
+        "source": "Eventos",
+        "reference": "EV-12",
+        "description": "Evento no salão nobre",
+        "amount": 5500,
+        "status": "atrasado",
+        "method": "Transferência",
+        "receivedAt": null,
+        "entryId": null
+      },
+      {
+        "id": "EN-1006",
+        "date": "2026-12-12",
+        "due": "2026-12-28",
+        "source": "Reservas",
+        "reference": "REV-26",
+        "description": "Pacote de réveillon",
+        "amount": 18400,
+        "status": "previsto",
+        "method": "Cartão",
+        "receivedAt": null,
+        "entryId": null
       }
     ]
   }
