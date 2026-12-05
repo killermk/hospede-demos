@@ -1814,7 +1814,7 @@
         "area": "Elevador social",
         "title": "Ruído no elevador",
         "description": "Ruído metálico no 3º andar. Uso restrito até avaliação.",
-        "priority": "crítica",
+        "priority": "alta",
         "status": "quote",
         "source": "PMS · manutenção",
         "openedBy": "Tiago",
